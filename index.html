@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>LAB3 - Gerenciamento de Alunos</title>
+</head>
+<body>
+  <h1>Lab3 - Gerenciamento de Alunos</h1>
+
+  <form id="formAluno">
+    <label>Nome: <input type="text" id="nome" required></label><br><br>
+    <label>Idade: <input type="number" id="idade" required></label><br><br>
+    <label>Curso:
+      <select id="curso" required>
+        <option value="">Selecione...</option>
+        <option value="JavaScript">JavaScript</option>
+        <option value="Python">Python</option>
+        <option value="Java">Java</option>
+      </select>
+    </label><br><br>
+    <label>Nota Final: <input type="number" id="notaFinal" required></label><br><br>
+    <button type="submit">Cadastrar</button>
+  </form>
+
+  <h2>Lista de Alunos</h2>
+  <table border="1" id="tabelaAlunos" style="border-collapse: collapse;">
+    <thead>
+      <tr>
+        <th>Nome</th>
+        <th>Idade</th>
+        <th>Curso</th>
+        <th>Nota Final</th>
+        <th>Aprovado?</th>
+        <th>Ações</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+
+  <h2>Relatórios</h2>
+  <button id="btnAprovados">Listar Aprovados</button>
+  <button id="btnMediaNotas">Média das Notas</button>
+  <button id="btnMediaIdades">Média das Idades</button>
+  <button id="btnOrdemAlfabetica">Nomes em Ordem Alfabética</button>
+  <button id="btnQtdCursos">Quantidade por Curso</button>
+
+  <div id="relatorios"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
